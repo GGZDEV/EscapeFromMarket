@@ -1,0 +1,15 @@
+{
+  "name": "escape-from-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un caddie, un hypermarché, aucune intention de payer.",
+  "scripts": { "start": "python3 -m http.server 8000 --directory site" },
+  "devDependencies": {
+    "@fontsource/caprasimo": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/libre-barcode-39": "^6.0.0",
+    "@fontsource/sofia-sans-condensed": "^6.0.0",
+    "@fontsource/sofia-sans-extra-condensed": "^6.0.0",
+    "three": "0.170.0"
+  }
+}
