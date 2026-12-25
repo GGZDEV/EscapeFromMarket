@@ -12,6 +12,19 @@ npm start
 
 Puis ouvre http://localhost:8000. Il faut Python 3 et une connexion : Three.js et les polices viennent d'un CDN. Ouvrir `index.html` directement ne marche pas, il faut passer par le serveur.
 
+## Mise en production
+
+https://escapefrommarket.ggz.ovh, publié par Deployer (identifiant `escapefrommarket`) avec `deploy/application.json`, `compose.yaml` et `Dockerfile` : nginx sert `site/` sur `192.168.1.236:3600`.
+
+Le jeu n'a ni serveur applicatif, ni base, ni secret : aucun volume à sauvegarder, les records restent dans le navigateur.
+
+Pour essayer l'image sans toucher à la production :
+
+```sh
+APP_PORT=3601 APP_IMAGE=escapefrommarket:essai docker-compose -p essai-efm up -d --build
+docker-compose -p essai-efm down --rmi all
+```
+
 ## Commandes
 
 | Action | Clavier | Manette |

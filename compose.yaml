@@ -1,0 +1,16 @@
+# Jeu statique : aucune base, aucun secret, aucun volume (les records restent dans le navigateur).
+services:
+  web:
+    build: .
+    image: ${APP_IMAGE:-escapefrommarket:local}
+    restart: unless-stopped
+    ports:
+      - "192.168.1.236:${APP_PORT:-3600}:80"
+    mem_limit: 64m
+    logging:
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
