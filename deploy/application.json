@@ -1,0 +1,6 @@
+{
+  "compose": "compose.yaml",
+  "healthUrl": "http://192.168.1.236:3600/",
+  "expect": "Escape From Market",
+  "upstream": "http://192.168.1.236:3600"
+}
