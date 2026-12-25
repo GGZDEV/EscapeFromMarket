@@ -3,13 +3,23 @@
   "version": "1.0.0",
   "private": true,
   "description": "Un caddie, un hypermarché, aucune intention de payer.",
-  "scripts": { "start": "python3 -m http.server 8000 --directory site" },
+  "scripts": {
+    "start": "python3 -m http.server 8000 --directory site"
+  },
   "devDependencies": {
+    "@fontsource/alfa-slab-one": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
     "@fontsource/caprasimo": "^5.3.1",
+    "@fontsource/chango": "^5.3.1",
     "@fontsource/dm-sans": "^5.3.1",
     "@fontsource/libre-barcode-39": "^6.0.0",
+    "@fontsource/lobster": "^5.3.1",
+    "@fontsource/pacifico": "^5.3.1",
+    "@fontsource/righteous": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
     "@fontsource/sofia-sans-condensed": "^6.0.0",
     "@fontsource/sofia-sans-extra-condensed": "^6.0.0",
+    "@fontsource/titan-one": "^5.3.1",
     "three": "0.170.0"
   }
 }

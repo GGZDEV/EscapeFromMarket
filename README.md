@@ -39,7 +39,7 @@ Sur téléphone, le caddie avance tout seul : le pouce gauche tourne, vers le ba
 
 ## Régénérer les décors
 
-À lancer depuis la racine, avec `npm install` et `pip install bpy numpy pillow opencv-python-headless` :
+À lancer depuis la racine, avec `npm install` et `pip install bpy numpy pillow opencv-python-headless fonttools brotli` :
 
 ```sh
 python3 build/world.py          # magasin et objets
